@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto - Futbol Skills</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <header>
+        <h1>Futbol Skills</h1>
+        <nav>
+            <a href="index.html">Inicio</a>
+            <a href="productos.html">Productos</a>
+            <a href="ofertas .html">Ofertas</a>
+            <a href="soporte.html" class="activo">Contacto</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="contacto-section">
+            <h2>Contacto y Soporte</h2>
+            <p class="subtitulo">¿Tienes dudas? ¿Necesitas ayuda? Estamos aquí para ti.</p>
+
+            <div class="contacto-grid">
+                <!-- Formulario de contacto -->
+                <div class="contacto-form">
+                    <h3>Envíanos un mensaje</h3>
+                    
+                    <form action="#" method="POST">
+                        <div class="campo-form">
+                            <label for="nombre">Nombre completo</label>
+                            <input type="text" id="nombre" name="nombre" required>
+                        </div>
+
+                        <div class="campo-form">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+
+                        <div class="campo-form">
+                            <label for="telefono">Teléfono (opcional)</label>
+                            <input type="tel" id="telefono" name="telefono">
+                        </div>
+
+                        <div class="campo-form">
+                            <label for="asunto">Asunto</label>
+                            <select id="asunto" name="asunto" required>
+                                <option value="">Selecciona una opción</option>
+                                <option value="consulta">Consulta general</option>
+                                <option value="soporte">Soporte técnico</option>
+                                <option value="devolucion">Devolución o cambio</option>
+                                <option value="pedido">Problema con mi pedido</option>
+                            </select>
+                        </div>
+
+                        <div class="campo-form">
+                            <label for="mensaje">Mensaje</label>
+                            <textarea id="mensaje" name="mensaje" rows="5" required></textarea>
+                        </div>
+
+                        <button type="submit" class="btn">Enviar mensaje</button>
+                    </form>
+                </div>
+
+                <!-- Información de contacto -->
+                <div class="contacto-info">
+                    <h3>Información de contacto</h3>
+                    
+                    <div class="info-card">
+                        <div class="info-icono">📧</div>
+                        <div>
+                            <h4>Email</h4>
+                            <p>soporte@futbolskills.com</p>
+                            <span class="info-nota">Respuesta en menos de 24h</span>
+                        </div>
+                    </div>
+
+                    <div class="info-card">
+                        <div class="info-icono">📞</div>
+                        <div>
+                            <h4>Teléfono</h4>
+                            <p>+34 123 456 789</p>
+                            <span class="info-nota">Lun-Vie: 9:00 - 18:00</span>
+                        </div>
+                    </div>
+
+                    <div class="info-card">
+                        <div class="info-icono">📍</div>
+                        <div>
+                            <h4>Dirección</h4>
+                            <p>Calle del Deporte, 123</p>
+                            <span class="info-nota">Madrid, 28001</span>
+                        </div>
+                    </div>
+
+                    <div class="info-card">
+                        <div class="info-icono">💬</div>
+                        <div>
+                            <h4>Chat en vivo</h4>
+                            <p>Disponible de 10:00 a 20:00</p>
+                            <button class="btn-chat">Iniciar chat</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Preguntas frecuentes -->
+            <div class="faq-section">
+                <h3>Preguntas frecuentes</h3>
+                <div class="faq-grid">
+                    <div class="faq-card">
+                        <h4>¿Cómo hago una devolución?</h4>
+                        <p>Tienes 30 días para devolver cualquier producto en su estado original.</p>
+                        <a href="#" class="faq-link">Ver más →</a>
+                    </div>
+                    
+                    <div class="faq-card">
+                        <h4>¿Cuánto tarda el envío?</h4>
+                        <p>Los envíos suelen llegar en 2-4 días laborables.</p>
+                        <a href="#" class="faq-link">Ver más →</a>
+                    </div>
+                    
+                    <div class="faq-card">
+                        <h4>¿Cómo seguimiento mi pedido?</h4>
+                        <p>Te enviaremos un número de seguimiento cuando tu pedido sea enviado.</p>
+                        <a href="#" class="faq-link">Ver más →</a>
+                    </div>
+                    
+                    <div class="faq-card">
+                        <h4>¿Tienen tienda física?</h4>
+                        <p>Sí, tenemos tienda en Madrid. ¡Visítanos!</p>
+                        <a href="#" class="faq-link">Ver más →</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 Futbol Skills - Todos los derechos reservados</p>
+    </footer>
+</body>
+</html>
